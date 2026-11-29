@@ -19,6 +19,8 @@ MEDIA = SITE / "media"
 TITLES = json.loads((ROOT / "data" / "titles.json").read_text(encoding="utf-8"))
 EXCLUDE = set(json.loads((ROOT / "data" / "exclude.json").read_text(encoding="utf-8")))  # 사이트에서 뺄 원본 파일명
 
+VIDEO_FROM = "20261127"  # 이 날짜 이전 영상은 Pages 1GB 제한 때문에 사이트에서 뺀다
+
 for sub in ("photos", "thumbs", "videos", "posters"):
     (MEDIA / sub).mkdir(parents=True, exist_ok=True)
 
@@ -71,6 +73,8 @@ for d in sorted(p for p in SRC.iterdir() if p.is_dir()):
         if ext in (".jpg", ".jpeg", ".png"):
             entry["photos"].append(photo(f, key))
         elif ext == ".mp4":
+            if date < VIDEO_FROM:
+                continue
             print("video:", f.name, flush=True)
             entry["videos"].append(video(f, key))
     days.append(entry)
