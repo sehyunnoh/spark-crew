@@ -779,5 +779,649 @@
     "duration": 276
    }
   ]
+ },
+ {
+  "date": "2026-11-28",
+  "title": "대회",
+  "photos": [],
+  "videos": [],
+  "sections": [
+   {
+    "title": "도착",
+    "photos": [
+     {
+      "src": "media/photos/20261128_082559.webp",
+      "thumb": "media/thumbs/20261128_082559.webp",
+      "w": 1600,
+      "h": 1200
+     },
+     {
+      "src": "media/photos/20261128_082602.webp",
+      "thumb": "media/thumbs/20261128_082602.webp",
+      "w": 1600,
+      "h": 1200
+     },
+     {
+      "src": "media/photos/20261128_082607.webp",
+      "thumb": "media/thumbs/20261128_082607.webp",
+      "w": 1600,
+      "h": 1200
+     },
+     {
+      "src": "media/photos/20261128_083343.webp",
+      "thumb": "media/thumbs/20261128_083343.webp",
+      "w": 1200,
+      "h": 1600
+     },
+     {
+      "src": "media/photos/20261128_083451.webp",
+      "thumb": "media/thumbs/20261128_083451.webp",
+      "w": 1200,
+      "h": 1600
+     },
+     {
+      "src": "media/photos/20261128_20261128_104752873.webp",
+      "thumb": "media/thumbs/20261128_20261128_104752873.webp",
+      "w": 1200,
+      "h": 1600
+     }
+    ],
+    "videos": [
+     {
+      "src": "media/videos/20261128_082614.mp4",
+      "poster": "media/posters/20261128_082614.webp",
+      "duration": 9
+     }
+    ]
+   },
+   {
+    "title": "Opening Ceremony",
+    "photos": [
+     {
+      "src": "media/photos/20261128_083707.webp",
+      "thumb": "media/thumbs/20261128_083707.webp",
+      "w": 1200,
+      "h": 1600
+     },
+     {
+      "src": "media/photos/20261128_084127.webp",
+      "thumb": "media/thumbs/20261128_084127.webp",
+      "w": 1600,
+      "h": 1200
+     },
+     {
+      "src": "media/photos/20261128_084438.webp",
+      "thumb": "media/thumbs/20261128_084438.webp",
+      "w": 1600,
+      "h": 1200
+     }
+    ],
+    "videos": [
+     {
+      "src": "media/videos/20261128_083714.mp4",
+      "poster": "media/posters/20261128_083714.webp",
+      "duration": 12
+     },
+     {
+      "src": "media/videos/20261128_083812.mp4",
+      "poster": "media/posters/20261128_083812.webp",
+      "duration": 12
+     },
+     {
+      "src": "media/videos/20261128_084138.mp4",
+      "poster": "media/posters/20261128_084138.webp",
+      "duration": 10
+     },
+     {
+      "src": "media/videos/20261128_085312.mp4",
+      "poster": "media/posters/20261128_085312.webp",
+      "duration": 80
+     },
+     {
+      "src": "media/videos/20261128_085958.mp4",
+      "poster": "media/posters/20261128_085958.webp",
+      "duration": 8
+     },
+     {
+      "src": "media/videos/20261128_090154.mp4",
+      "poster": "media/posters/20261128_090154.webp",
+      "duration": 14
+     },
+     {
+      "src": "media/videos/20261128_090314.mp4",
+      "poster": "media/posters/20261128_090314.webp",
+      "duration": 14
+     },
+     {
+      "src": "media/videos/20261128_090437.mp4",
+      "poster": "media/posters/20261128_090437.webp",
+      "duration": 12
+     },
+     {
+      "src": "media/videos/20261128_090538.mp4",
+      "poster": "media/posters/20261128_090538.webp",
+      "duration": 32
+     },
+     {
+      "src": "media/videos/20261128_091055.mp4",
+      "poster": "media/posters/20261128_091055.webp",
+      "duration": 28
+     },
+     {
+      "src": "media/videos/20261128_091550.mp4",
+      "poster": "media/posters/20261128_091550.webp",
+      "duration": 13
+     },
+     {
+      "src": "media/videos/20261128_091806.mp4",
+      "poster": "media/posters/20261128_091806.webp",
+      "duration": 19
+     },
+     {
+      "src": "media/videos/20261128_092327.mp4",
+      "poster": "media/posters/20261128_092327.webp",
+      "duration": 8
+     }
+    ]
+   },
+   {
+    "title": "Robot Practice",
+    "photos": [
+     {
+      "src": "media/photos/20261128_100958.webp",
+      "thumb": "media/thumbs/20261128_100958.webp",
+      "w": 1600,
+      "h": 1200
+     },
+     {
+      "src": "media/photos/20261128_101012.webp",
+      "thumb": "media/thumbs/20261128_101012.webp",
+      "w": 1600,
+      "h": 1200
+     },
+     {
+      "src": "media/photos/20261128_101017.webp",
+      "thumb": "media/thumbs/20261128_101017.webp",
+      "w": 1600,
+      "h": 1200
+     },
+     {
+      "src": "media/photos/20261128_101020.webp",
+      "thumb": "media/thumbs/20261128_101020.webp",
+      "w": 1600,
+      "h": 1200
+     }
+    ],
+    "videos": [
+     {
+      "src": "media/videos/20261128_093535.mp4",
+      "poster": "media/posters/20261128_093535.webp",
+      "duration": 13
+     },
+     {
+      "src": "media/videos/20261128_095116.mp4",
+      "poster": "media/posters/20261128_095116.webp",
+      "duration": 40
+     },
+     {
+      "src": "media/videos/20261128_095218.mp4",
+      "poster": "media/posters/20261128_095218.webp",
+      "duration": 27
+     },
+     {
+      "src": "media/videos/20261128_095504.mp4",
+      "poster": "media/posters/20261128_095504.webp",
+      "duration": 5
+     },
+     {
+      "src": "media/videos/20261128_095605.mp4",
+      "poster": "media/posters/20261128_095605.webp",
+      "duration": 222
+     },
+     {
+      "src": "media/videos/20261128_101045.mp4",
+      "poster": "media/posters/20261128_101045.webp",
+      "duration": 23
+     },
+     {
+      "src": "media/videos/20261128_101733.mp4",
+      "poster": "media/posters/20261128_101733.webp",
+      "duration": 46
+     },
+     {
+      "src": "media/videos/20261128_102113.mp4",
+      "poster": "media/posters/20261128_102113.webp",
+      "duration": 169
+     }
+    ]
+   },
+   {
+    "title": "다른 팀 innovation",
+    "photos": [
+     {
+      "src": "media/photos/20261128_20261128_133123075.webp",
+      "thumb": "media/thumbs/20261128_20261128_133123075.webp",
+      "w": 1200,
+      "h": 1600
+     },
+     {
+      "src": "media/photos/20261128_20261128_133123075_01.webp",
+      "thumb": "media/thumbs/20261128_20261128_133123075_01.webp",
+      "w": 1600,
+      "h": 1200
+     },
+     {
+      "src": "media/photos/20261128_20261128_133123075_02.webp",
+      "thumb": "media/thumbs/20261128_20261128_133123075_02.webp",
+      "w": 1200,
+      "h": 1600
+     }
+    ],
+    "videos": []
+   },
+   {
+    "title": "Judging",
+    "photos": [
+     {
+      "src": "media/photos/20261128_113735.webp",
+      "thumb": "media/thumbs/20261128_113735.webp",
+      "w": 1600,
+      "h": 1200
+     },
+     {
+      "src": "media/photos/20261128_113738.webp",
+      "thumb": "media/thumbs/20261128_113738.webp",
+      "w": 1600,
+      "h": 1200
+     },
+     {
+      "src": "media/photos/20261128_114631.webp",
+      "thumb": "media/thumbs/20261128_114631.webp",
+      "w": 1600,
+      "h": 1200
+     },
+     {
+      "src": "media/photos/20261128_114646.webp",
+      "thumb": "media/thumbs/20261128_114646.webp",
+      "w": 1600,
+      "h": 1200
+     }
+    ],
+    "videos": [
+     {
+      "src": "media/videos/20261128_114700.mp4",
+      "poster": "media/posters/20261128_114700.webp",
+      "duration": 254
+     },
+     {
+      "src": "media/videos/20261128_115117.mp4",
+      "poster": "media/posters/20261128_115117.webp",
+      "duration": 326
+     },
+     {
+      "src": "media/videos/20261128_115646.mp4",
+      "poster": "media/posters/20261128_115646.webp",
+      "duration": 261
+     },
+     {
+      "src": "media/videos/20261128_20261128_123116556.mp4",
+      "poster": "media/posters/20261128_20261128_123116556.webp",
+      "duration": 16
+     }
+    ]
+   },
+   {
+    "title": "Lunch",
+    "photos": [
+     {
+      "src": "media/photos/20261128_122456.webp",
+      "thumb": "media/thumbs/20261128_122456.webp",
+      "w": 1600,
+      "h": 1200
+     },
+     {
+      "src": "media/photos/20261128_122459.webp",
+      "thumb": "media/thumbs/20261128_122459.webp",
+      "w": 1600,
+      "h": 1200
+     },
+     {
+      "src": "media/photos/20261128_123502.webp",
+      "thumb": "media/thumbs/20261128_123502.webp",
+      "w": 1200,
+      "h": 1600
+     },
+     {
+      "src": "media/photos/20261128_123506.webp",
+      "thumb": "media/thumbs/20261128_123506.webp",
+      "w": 1200,
+      "h": 1600
+     },
+     {
+      "src": "media/photos/20261128_123510.webp",
+      "thumb": "media/thumbs/20261128_123510.webp",
+      "w": 1600,
+      "h": 1200
+     },
+     {
+      "src": "media/photos/20261128_123513.webp",
+      "thumb": "media/thumbs/20261128_123513.webp",
+      "w": 1600,
+      "h": 1200
+     },
+     {
+      "src": "media/photos/20261128_20261128_122936172.webp",
+      "thumb": "media/thumbs/20261128_20261128_122936172.webp",
+      "w": 1600,
+      "h": 1200
+     }
+    ],
+    "videos": []
+   },
+   {
+    "title": "기다리면서",
+    "photos": [
+     {
+      "src": "media/photos/20261128_20261128_143325766.webp",
+      "thumb": "media/thumbs/20261128_20261128_143325766.webp",
+      "w": 1200,
+      "h": 1600
+     },
+     {
+      "src": "media/photos/20261128_20261128_143325766_01.webp",
+      "thumb": "media/thumbs/20261128_20261128_143325766_01.webp",
+      "w": 1200,
+      "h": 1600
+     },
+     {
+      "src": "media/photos/20261128_20261128_143325766_02.webp",
+      "thumb": "media/thumbs/20261128_20261128_143325766_02.webp",
+      "w": 1200,
+      "h": 1600
+     },
+     {
+      "src": "media/photos/20261128_20261128_143325766_03.webp",
+      "thumb": "media/thumbs/20261128_20261128_143325766_03.webp",
+      "w": 1200,
+      "h": 1600
+     },
+     {
+      "src": "media/photos/20261128_20261128_143325766_04.webp",
+      "thumb": "media/thumbs/20261128_20261128_143325766_04.webp",
+      "w": 1200,
+      "h": 1600
+     },
+     {
+      "src": "media/photos/20261128_20261128_143325766_12.webp",
+      "thumb": "media/thumbs/20261128_20261128_143325766_12.webp",
+      "w": 1200,
+      "h": 1600
+     },
+     {
+      "src": "media/photos/20261128_20261128_143325766_13.webp",
+      "thumb": "media/thumbs/20261128_20261128_143325766_13.webp",
+      "w": 1200,
+      "h": 1600
+     },
+     {
+      "src": "media/photos/20261128_20261128_143325766_14.webp",
+      "thumb": "media/thumbs/20261128_20261128_143325766_14.webp",
+      "w": 1200,
+      "h": 1600
+     },
+     {
+      "src": "media/photos/20261128_20261128_143325766_15.webp",
+      "thumb": "media/thumbs/20261128_20261128_143325766_15.webp",
+      "w": 1200,
+      "h": 1600
+     },
+     {
+      "src": "media/photos/20261128_20261128_143325766_16.webp",
+      "thumb": "media/thumbs/20261128_20261128_143325766_16.webp",
+      "w": 1200,
+      "h": 1600
+     },
+     {
+      "src": "media/photos/20261128_20261128_143325766_17.webp",
+      "thumb": "media/thumbs/20261128_20261128_143325766_17.webp",
+      "w": 1200,
+      "h": 1600
+     }
+    ],
+    "videos": []
+   },
+   {
+    "title": "Robot Missions",
+    "photos": [
+     {
+      "src": "media/photos/20261128_130501.webp",
+      "thumb": "media/thumbs/20261128_130501.webp",
+      "w": 1200,
+      "h": 1600
+     },
+     {
+      "src": "media/photos/20261128_130515.webp",
+      "thumb": "media/thumbs/20261128_130515.webp",
+      "w": 1200,
+      "h": 1600
+     },
+     {
+      "src": "media/photos/20261128_133147.webp",
+      "thumb": "media/thumbs/20261128_133147.webp",
+      "w": 1600,
+      "h": 1200
+     },
+     {
+      "src": "media/photos/20261128_133149.webp",
+      "thumb": "media/thumbs/20261128_133149.webp",
+      "w": 1600,
+      "h": 1200
+     },
+     {
+      "src": "media/photos/20261128_135723.webp",
+      "thumb": "media/thumbs/20261128_135723.webp",
+      "w": 1200,
+      "h": 1600
+     },
+     {
+      "src": "media/photos/20261128_135813.webp",
+      "thumb": "media/thumbs/20261128_135813.webp",
+      "w": 1200,
+      "h": 1600
+     },
+     {
+      "src": "media/photos/20261128_140206.webp",
+      "thumb": "media/thumbs/20261128_140206.webp",
+      "w": 1200,
+      "h": 1600
+     },
+     {
+      "src": "media/photos/20261128_20261128_143325766_05.webp",
+      "thumb": "media/thumbs/20261128_20261128_143325766_05.webp",
+      "w": 1200,
+      "h": 1600
+     },
+     {
+      "src": "media/photos/20261128_20261128_143325766_06.webp",
+      "thumb": "media/thumbs/20261128_20261128_143325766_06.webp",
+      "w": 1200,
+      "h": 1600
+     },
+     {
+      "src": "media/photos/20261128_20261128_143325766_07.webp",
+      "thumb": "media/thumbs/20261128_20261128_143325766_07.webp",
+      "w": 1200,
+      "h": 1600
+     },
+     {
+      "src": "media/photos/20261128_20261128_143325766_08.webp",
+      "thumb": "media/thumbs/20261128_20261128_143325766_08.webp",
+      "w": 1200,
+      "h": 1600
+     },
+     {
+      "src": "media/photos/20261128_20261128_143325766_09.webp",
+      "thumb": "media/thumbs/20261128_20261128_143325766_09.webp",
+      "w": 1200,
+      "h": 1600
+     },
+     {
+      "src": "media/photos/20261128_20261128_143325766_10.webp",
+      "thumb": "media/thumbs/20261128_20261128_143325766_10.webp",
+      "w": 1200,
+      "h": 1600
+     },
+     {
+      "src": "media/photos/20261128_20261128_143325766_11.webp",
+      "thumb": "media/thumbs/20261128_20261128_143325766_11.webp",
+      "w": 1200,
+      "h": 1600
+     }
+    ],
+    "videos": [
+     {
+      "src": "media/videos/20261128_133939.mp4",
+      "poster": "media/posters/20261128_133939.webp",
+      "duration": 194
+     },
+     {
+      "src": "media/videos/20261128_140943.mp4",
+      "poster": "media/posters/20261128_140943.webp",
+      "duration": 173
+     }
+    ]
+   },
+   {
+    "title": "결과 기다리면서",
+    "photos": [
+     {
+      "src": "media/photos/20261128_144310.webp",
+      "thumb": "media/thumbs/20261128_144310.webp",
+      "w": 1200,
+      "h": 1600
+     }
+    ],
+    "videos": [
+     {
+      "src": "media/videos/20261128_145203.mp4",
+      "poster": "media/posters/20261128_145203.webp",
+      "duration": 10
+     },
+     {
+      "src": "media/videos/20261128_152218.mp4",
+      "poster": "media/posters/20261128_152218.webp",
+      "duration": 14
+     }
+    ]
+   },
+   {
+    "title": "closing ceremony",
+    "photos": [
+     {
+      "src": "media/photos/20261128_20261128_155311743.webp",
+      "thumb": "media/thumbs/20261128_20261128_155311743.webp",
+      "w": 1200,
+      "h": 1600
+     },
+     {
+      "src": "media/photos/20261128_20261128_155311743_01.webp",
+      "thumb": "media/thumbs/20261128_20261128_155311743_01.webp",
+      "w": 1200,
+      "h": 1600
+     },
+     {
+      "src": "media/photos/20261128_20261128_155311743_02.webp",
+      "thumb": "media/thumbs/20261128_20261128_155311743_02.webp",
+      "w": 1200,
+      "h": 1600
+     },
+     {
+      "src": "media/photos/20261128_20261128_155311743_03.webp",
+      "thumb": "media/thumbs/20261128_20261128_155311743_03.webp",
+      "w": 1200,
+      "h": 1600
+     },
+     {
+      "src": "media/photos/20261128_20261128_155311743_04.webp",
+      "thumb": "media/thumbs/20261128_20261128_155311743_04.webp",
+      "w": 1200,
+      "h": 1600
+     },
+     {
+      "src": "media/photos/20261128_20261128_155311743_05.webp",
+      "thumb": "media/thumbs/20261128_20261128_155311743_05.webp",
+      "w": 1200,
+      "h": 1600
+     }
+    ],
+    "videos": []
+   },
+   {
+    "title": "행사 끝나고",
+    "photos": [
+     {
+      "src": "media/photos/20261128_161719.webp",
+      "thumb": "media/thumbs/20261128_161719.webp",
+      "w": 1600,
+      "h": 1200
+     },
+     {
+      "src": "media/photos/20261128_161723.webp",
+      "thumb": "media/thumbs/20261128_161723.webp",
+      "w": 1600,
+      "h": 1200
+     },
+     {
+      "src": "media/photos/20261128_161725.webp",
+      "thumb": "media/thumbs/20261128_161725.webp",
+      "w": 1600,
+      "h": 1200
+     },
+     {
+      "src": "media/photos/20261128_161726.webp",
+      "thumb": "media/thumbs/20261128_161726.webp",
+      "w": 1600,
+      "h": 1200
+     },
+     {
+      "src": "media/photos/20261128_20261128_163247631.webp",
+      "thumb": "media/thumbs/20261128_20261128_163247631.webp",
+      "w": 1600,
+      "h": 1200
+     },
+     {
+      "src": "media/photos/20261128_20261128_163247631_01.webp",
+      "thumb": "media/thumbs/20261128_20261128_163247631_01.webp",
+      "w": 1600,
+      "h": 1200
+     },
+     {
+      "src": "media/photos/20261128_20261128_163247631_02.webp",
+      "thumb": "media/thumbs/20261128_20261128_163247631_02.webp",
+      "w": 1600,
+      "h": 1200
+     },
+     {
+      "src": "media/photos/20261128_20261128_163247631_03.webp",
+      "thumb": "media/thumbs/20261128_20261128_163247631_03.webp",
+      "w": 1600,
+      "h": 1200
+     },
+     {
+      "src": "media/photos/20261128_20261128_163247631_04.webp",
+      "thumb": "media/thumbs/20261128_20261128_163247631_04.webp",
+      "w": 1600,
+      "h": 1200
+     },
+     {
+      "src": "media/photos/20261128_20261128_163247631_05.webp",
+      "thumb": "media/thumbs/20261128_20261128_163247631_05.webp",
+      "w": 1600,
+      "h": 1200
+     }
+    ],
+    "videos": []
+   }
+  ]
  }
 ]

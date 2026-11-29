@@ -3,13 +3,33 @@
   var DOW = ['일', '월', '화', '수', '목', '금', '토'];
   var MAX = 6;
   var tl = document.getElementById('tl');
-  var DAYS = [];
+  var GROUPS = [];
 
   var CAM = '<svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17 10.5V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2v-3.5l5 4v-11z"/></svg>';
   var TAGCLS = { 'Picnic': 'picnic', '리허설': 'rehearsal' };
 
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   function fmt(sec) { var m = Math.floor(sec / 60), s = sec % 60; return m + ':' + (s < 10 ? '0' : '') + s; }
+
+  function body(g, di, m, d, title) {
+    var photos = g.photos, shown = photos.slice(0, MAX), rest = photos.length - MAX, html = '';
+    if (photos.length) {
+      html += '<div class="grid' + (shown.length === 2 ? ' two' : '') + '">' + shown.map(function (ph, i) {
+        var more = (i === MAX - 1 && rest > 0) ? ' class="more" data-more="+' + (rest + 1) + '"' : '';
+        return '<a href="' + ph.src + '" data-d="' + di + '" data-i="' + i + '"' + more + '><img loading="lazy" decoding="async" width="' +
+          ph.w + '" height="' + ph.h + '" src="' + ph.thumb + '" alt="' + m + '월 ' + d + '일 ' + esc(title) + ' 사진 ' + (i + 1) + '"></a>';
+      }).join('') + '</div>';
+    }
+    if (g.videos.length) {
+      html += '<div class="vlabel">' + CAM + ' 영상 ' + g.videos.length + '개</div><div class="car">' +
+        '<button class="arrow l" aria-label="이전 영상">‹</button><button class="arrow r" aria-label="다음 영상">›</button>' +
+        '<div class="track">' + g.videos.map(function (v, i) {
+          return '<button class="slide" data-d="' + di + '" data-v="' + i + '" aria-label="영상 ' + (i + 1) + ' 재생"><img loading="lazy" src="' +
+            v.poster + '" alt=""><span class="play"></span><span class="cap"><span>영상 ' + (i + 1) + '</span><span>' + fmt(v.duration) + '</span></span></button>';
+        }).join('') + '</div><div class="dots">' + g.videos.map(function (_, i) { return '<i class="' + (i ? '' : 'on') + '"></i>'; }).join('') + '</div></div>';
+    }
+    return html;
+  }
 
   function render(days) {
     var lastKey = null;
@@ -23,30 +43,27 @@
         tl.appendChild(mo);
         lastKey = y + '-' + m;
       }
-      var photos = day.photos, shown = photos.slice(0, MAX), rest = photos.length - MAX;
+      var secs = day.sections || [day];
+      var tp = 0, tv = 0;
+      secs.forEach(function (g) { tp += g.photos.length; tv += g.videos.length; });
       var it = document.createElement('article');
       it.className = 'item';
       var counts = [];
-      if (photos.length) counts.push('사진 ' + photos.length);
-      if (day.videos.length) counts.push('영상 ' + day.videos.length);
+      if (tp) counts.push('사진 ' + tp);
+      if (tv) counts.push('영상 ' + tv);
       var html = '<div class="node"></div><div class="dateline"><h3 class="d">' + m + '월 ' + d + '일<small>' + dow +
         '</small></h3><span class="tag ' + (TAGCLS[day.title] || '') + '">' + esc(day.title) + '</span><span class="cnt">' +
         counts.join(' · ') + '</span></div><div class="card">';
-      if (photos.length) {
-        html += '<div class="grid' + (shown.length === 2 ? ' two' : '') + '">' + shown.map(function (ph, i) {
-          var more = (i === MAX - 1 && rest > 0) ? ' class="more" data-more="+' + (rest + 1) + '"' : '';
-          return '<a href="' + ph.src + '" data-d="' + di + '" data-i="' + i + '"' + more + '><img loading="lazy" decoding="async" width="' +
-            ph.w + '" height="' + ph.h + '" src="' + ph.thumb + '" alt="' + m + '월 ' + d + '일 ' + esc(day.title) + ' 사진 ' + (i + 1) + '"></a>';
-        }).join('') + '</div>';
-      }
-      if (day.videos.length) {
-        html += '<div class="vlabel">' + CAM + ' 영상 ' + day.videos.length + '개</div><div class="car">' +
-          '<button class="arrow l" aria-label="이전 영상">‹</button><button class="arrow r" aria-label="다음 영상">›</button>' +
-          '<div class="track">' + day.videos.map(function (v, i) {
-            return '<button class="slide" data-d="' + di + '" data-v="' + i + '" aria-label="영상 ' + (i + 1) + ' 재생"><img loading="lazy" src="' +
-              v.poster + '" alt=""><span class="play"></span><span class="cap"><span>영상 ' + (i + 1) + '</span><span>' + fmt(v.duration) + '</span></span></button>';
-          }).join('') + '</div><div class="dots">' + day.videos.map(function (_, i) { return '<i class="' + (i ? '' : 'on') + '"></i>'; }).join('') + '</div></div>';
-      }
+      secs.forEach(function (g) {
+        var gi = GROUPS.push({ date: day.date, title: day.title, photos: g.photos, videos: g.videos }) - 1;
+        if (day.sections) {
+          var sc = [];
+          if (g.photos.length) sc.push('사진 ' + g.photos.length);
+          if (g.videos.length) sc.push('영상 ' + g.videos.length);
+          html += '<h4 class="sec">' + esc(g.title) + '<small>' + sc.join(' · ') + '</small></h4>';
+        }
+        html += body(g, gi, m, d, day.title);
+      });
       it.innerHTML = html + '</div>';
       tl.appendChild(it);
     });
@@ -89,10 +106,10 @@
   var lb = document.getElementById('lb'), lbimg = document.getElementById('lbimg'), lbc = document.getElementById('lbc');
   var cd = 0, ci = 0, lastFocus = null;
   function showPhoto() {
-    var ph = DAYS[cd].photos;
+    var ph = GROUPS[cd].photos;
     ci = (ci + ph.length) % ph.length;
     lbimg.src = ph[ci].src;
-    lbimg.alt = DAYS[cd].date + ' 사진 ' + (ci + 1);
+    lbimg.alt = GROUPS[cd].date + ' 사진 ' + (ci + 1);
     lbc.textContent = (ci + 1) + ' / ' + ph.length;
     var nx = new Image(); nx.src = ph[(ci + 1) % ph.length].src;
   }
@@ -114,8 +131,8 @@
   var vm = document.getElementById('vm'), vmv = document.getElementById('vmv');
   function openVideo(d, i) {
     lastFocus = document.activeElement;
-    vmv.src = DAYS[d].videos[i].src;
-    vmv.poster = DAYS[d].videos[i].poster;
+    vmv.src = GROUPS[d].videos[i].src;
+    vmv.poster = GROUPS[d].videos[i].poster;
     vm.hidden = false; document.body.style.overflow = 'hidden';
     vmv.play().catch(function () {});
   }
@@ -137,6 +154,6 @@
     } else if (!vm.hidden && e.key === 'Escape') closeVideo();
   });
 
-  fetch('media.json').then(function (r) { return r.json(); }).then(function (days) { DAYS = days; render(days); })
+  fetch('media.json').then(function (r) { return r.json(); }).then(function (days) { render(days); })
     .catch(function () { tl.insertAdjacentHTML('beforeend', '<p style="padding:20px">타임라인을 불러오지 못했어요. 새로고침 해 주세요.</p>'); });
 })();

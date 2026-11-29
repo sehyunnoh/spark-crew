@@ -7,6 +7,7 @@
 사용법:  python scripts/build_media.py
 """
 import json
+import re
 import subprocess
 from pathlib import Path
 
@@ -60,12 +61,9 @@ def video(f: Path, key: str):
             "duration": round(float(dur))}
 
 
-days = []
-for d in sorted(p for p in SRC.iterdir() if p.is_dir()):
-    date = d.name[:8]
-    entry = {"date": f"{date[:4]}-{date[4:6]}-{date[6:8]}",
-             "title": TITLES.get(date, TITLES["default"]), "photos": [], "videos": []}
-    for f in sorted(d.iterdir()):
+def collect(folder: Path, date: str, entry: dict):
+    """폴더 안의 사진/영상을 entry 의 photos/videos 에 추가한다."""
+    for f in sorted(p for p in folder.iterdir() if p.is_file()):
         if f.name in EXCLUDE:
             continue
         ext = f.suffix.lower()
@@ -77,8 +75,33 @@ for d in sorted(p for p in SRC.iterdir() if p.is_dir()):
                 continue
             print("video:", f.name, flush=True)
             entry["videos"].append(video(f, key))
+
+
+def section_title(name: str) -> str:
+    """'3-2. 다른 팀 innovation' -> '다른 팀 innovation' (앞의 번호 제거)"""
+    return re.sub(r"^\d+(-\d+)?\.\s*", "", name).strip()
+
+
+days = []
+for d in sorted(p for p in SRC.iterdir() if p.is_dir()):
+    date = d.name[:8]
+    entry = {"date": f"{date[:4]}-{date[4:6]}-{date[6:8]}",
+             "title": TITLES.get(date, TITLES["default"]), "photos": [], "videos": []}
+    collect(d, date, entry)
+    # 서브 폴더가 있으면 폴더별 섹션으로 나눈다 (폴더 이름 순서대로, 자연 정렬)
+    def order(p):
+        m = re.match(r"(\d+)(?:-(\d+))?", p.name)
+        return (int(m.group(1)), int(m.group(2) or 0), p.name) if m else (10**6, 0, p.name)
+    subs = sorted((p for p in d.iterdir() if p.is_dir()), key=order)
+    if subs:
+        entry["sections"] = []
+        for sd in subs:
+            sec = {"title": section_title(sd.name), "photos": [], "videos": []}
+            collect(sd, date, sec)
+            entry["sections"].append(sec)
     days.append(entry)
-    print(entry["date"], len(entry["photos"]), "photos", len(entry["videos"]), "videos", flush=True)
+    print(entry["date"], len(entry["photos"]), "photos", len(entry["videos"]), "videos",
+          len(entry.get("sections", [])), "sections", flush=True)
 
 (SITE / "media.json").write_text(json.dumps(days, ensure_ascii=False, indent=1), encoding="utf-8")
 size = sum(p.stat().st_size for p in MEDIA.rglob("*") if p.is_file()) / 1024 / 1024

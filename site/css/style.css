@@ -82,6 +82,9 @@ nav a:hover{border-color:var(--red)}
 .grid a:hover img{transform:scale(1.06)}
 .grid a.more::after{content:attr(data-more);position:absolute;inset:0;display:grid;place-items:center;background:rgba(20,33,61,.62);color:#fff;font-family:Montserrat;font-weight:800;font-size:26px}
 
+.sec{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin:22px 4px 10px;padding-top:16px;border-top:1px dashed var(--line);font-size:1.05rem;font-weight:800;color:var(--navy)}
+.card>.sec:first-child{margin-top:4px;padding-top:0;border-top:0}
+.sec small{font-size:.8rem;font-weight:600;color:var(--muted,#6b7280)}
 .vlabel{display:flex;align-items:center;gap:8px;font-weight:800;margin:20px 4px 10px;color:var(--navy)}
 .vlabel svg{color:var(--red)}
 .car{position:relative}
