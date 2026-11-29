@@ -20,7 +20,7 @@ MEDIA = SITE / "media"
 TITLES = json.loads((ROOT / "data" / "titles.json").read_text(encoding="utf-8"))
 EXCLUDE = set(json.loads((ROOT / "data" / "exclude.json").read_text(encoding="utf-8")))  # 사이트에서 뺄 원본 파일명
 
-VIDEO_FROM = "20261127"  # 이 날짜 이전 영상은 Pages 1GB 제한 때문에 사이트에서 뺀다
+VIDEO_FROM = "20261127"  # 이 날짜 이전 영상은 Pages 1GB 제한 때문에 사이트에서 뺀다 (사진이 없는 날은 예외)
 
 for sub in ("photos", "thumbs", "videos", "posters"):
     (MEDIA / sub).mkdir(parents=True, exist_ok=True)
@@ -61,7 +61,7 @@ def video(f: Path, key: str):
             "duration": round(float(dur))}
 
 
-def collect(folder: Path, date: str, entry: dict):
+def collect(folder: Path, date: str, entry: dict, force_video: bool = False):
     """폴더 안의 사진/영상을 entry 의 photos/videos 에 추가한다."""
     for f in sorted(p for p in folder.iterdir() if p.is_file()):
         if f.name in EXCLUDE:
@@ -71,7 +71,7 @@ def collect(folder: Path, date: str, entry: dict):
         if ext in (".jpg", ".jpeg", ".png"):
             entry["photos"].append(photo(f, key))
         elif ext == ".mp4":
-            if date < VIDEO_FROM:
+            if date < VIDEO_FROM and not force_video:
                 continue
             print("video:", f.name, flush=True)
             entry["videos"].append(video(f, key))
@@ -88,6 +88,9 @@ for d in sorted(p for p in SRC.iterdir() if p.is_dir()):
     entry = {"date": f"{date[:4]}-{date[4:6]}-{date[6:8]}",
              "title": TITLES.get(date, TITLES["default"]), "photos": [], "videos": []}
     collect(d, date, entry)
+    # 예외: 사진이 하나도 없어서 카드가 텅 비는 날은 이전 날짜여도 영상을 넣는다
+    if not entry["photos"] and not entry["videos"] and not any(p.is_dir() for p in d.iterdir()):
+        collect(d, date, entry, force_video=True)
     # 서브 폴더가 있으면 폴더별 섹션으로 나눈다 (폴더 이름 순서대로, 자연 정렬)
     def order(p):
         m = re.match(r"(\d+)(?:-(\d+))?", p.name)

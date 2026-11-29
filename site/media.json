@@ -729,7 +729,48 @@
   "date": "2026-11-21",
   "title": "연습",
   "photos": [],
-  "videos": []
+  "videos": [
+   {
+    "src": "media/videos/20261121_185314.mp4",
+    "poster": "media/posters/20261121_185314.webp",
+    "duration": 41
+   },
+   {
+    "src": "media/videos/20261121_191856.mp4",
+    "poster": "media/posters/20261121_191856.webp",
+    "duration": 187
+   },
+   {
+    "src": "media/videos/20261121_192443.mp4",
+    "poster": "media/posters/20261121_192443.webp",
+    "duration": 203
+   },
+   {
+    "src": "media/videos/20261121_193029.mp4",
+    "poster": "media/posters/20261121_193029.webp",
+    "duration": 204
+   },
+   {
+    "src": "media/videos/20261121_193508.mp4",
+    "poster": "media/posters/20261121_193508.webp",
+    "duration": 148
+   },
+   {
+    "src": "media/videos/20261121_194543.mp4",
+    "poster": "media/posters/20261121_194543.webp",
+    "duration": 85
+   },
+   {
+    "src": "media/videos/20261121_194737.mp4",
+    "poster": "media/posters/20261121_194737.webp",
+    "duration": 214
+   },
+   {
+    "src": "media/videos/20261121_195845.mp4",
+    "poster": "media/posters/20261121_195845.webp",
+    "duration": 303
+   }
+  ]
  },
  {
   "date": "2026-11-22",
@@ -754,7 +795,18 @@
   "date": "2026-11-26",
   "title": "연습",
   "photos": [],
-  "videos": []
+  "videos": [
+   {
+    "src": "media/videos/20261126_182948.mp4",
+    "poster": "media/posters/20261126_182948.webp",
+    "duration": 276
+   },
+   {
+    "src": "media/videos/20261126_183503.mp4",
+    "poster": "media/posters/20261126_183503.webp",
+    "duration": 278
+   }
+  ]
  },
  {
   "date": "2026-11-27",
