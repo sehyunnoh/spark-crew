@@ -48,6 +48,7 @@
       secs.forEach(function (g) { tp += g.photos.length; tv += g.videos.length; });
       var it = document.createElement('article');
       it.className = 'item';
+      it.id = 'd-' + day.date;
       var counts = [];
       if (tp) counts.push('사진 ' + tp);
       if (tv) counts.push('영상 ' + tv);
@@ -68,7 +69,18 @@
       tl.appendChild(it);
     });
     setup();
+    goHash();
   }
+
+  // #d-2026-11-28 같은 링크로 들어오면 해당 날짜로 이동 (이미지 로딩으로 위치가 밀리면 한 번 더 맞춤)
+  function goHash() {
+    var h = location.hash.slice(1), el = h && document.getElementById(h);
+    if (!el) return;
+    var go = function () { el.scrollIntoView({ behavior: 'auto', block: 'start' }); };
+    go();
+    setTimeout(go, 600);
+  }
+
 
   function setup() {
     var items = [].slice.call(document.querySelectorAll('.item'));
